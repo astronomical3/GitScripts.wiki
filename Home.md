@@ -4,6 +4,6 @@ Automatic scripts to automate your common Git workflows!
 
 Last modified: 02/25/2023
 
-# Script documentation
+# Links
 
-Click here for documentation
+* [Script Documentation](https://github.com/astronomical3/GitScripts/wiki/Script-Documentation)
