@@ -27,6 +27,7 @@ __Usages__
 - `~/Desktop/GitBasics/propergitfetch`
 
 __Important__
+
 Must be used within a git repo.
 
 
@@ -39,6 +40,7 @@ __Usages__
 - `~/Desktop/GitBasics/propergitpull`
 
 __Important__
+
 Must be used within a git repo.
 
 
@@ -51,4 +53,5 @@ __Usages__
 - `~/Desktop/GitBasics/quickpull`
 
 __Important__
+
 Must be used within a git repo.  Branch must also have been established as a remote-tracking branch.
