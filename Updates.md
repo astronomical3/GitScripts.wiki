@@ -1,0 +1,17 @@
+# 02-25-2023
+
+Hello, world!  Welcome to my GitScripts project, where I want to help create scripts where you can automate some of your most common, yet extremely mundane, Git workflows, such as:
+- Creating a new local project folder and empty Git repo
+- Creating a local clone of a remote Git repo you want to use
+- Fetching or pulling changes into a local branch
+- And so on!!!
+
+Right now, I have written this scripts in `bash`, so you will need to have a computer whose terminal can support the `bash` shell, and use that shell to use these scripts.  Also, right now, when you download the repo to your computer, please try putting it in a directory that you can remember easily, e.g. Desktop.
+
+If you have any idea of a common set of tasks you have to perform repeatedly while on Git, or if you have any problems using please let me know by sending in an issue [here](https://github.com/astronomical3/GitScripts/issues).  
+
+I hope to create more scripts soon.
+
+Have fun with these scripts!  :)
+
+Astro
