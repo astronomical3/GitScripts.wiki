@@ -7,3 +7,4 @@ Last modified: 02/25/2023
 # Links
 
 * [Script Documentation](https://github.com/astronomical3/GitScripts/wiki/Script-Documentation)
+* [Updates](https://github.com/astronomical3/GitScripts/wiki/Updates)
