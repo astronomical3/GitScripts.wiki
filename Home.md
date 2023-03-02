@@ -1,6 +1,6 @@
 # Welcome to the GitScripts wiki!
 
-Automatic scripts to automate your common Git workflows!
+Automatic `bash` scripts to automate your common Git workflows!
 
 Last modified: 03/01/2023
 
