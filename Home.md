@@ -2,7 +2,7 @@
 
 Automatic scripts to automate your common Git workflows!
 
-Last modified: 02/25/2023
+Last modified: 03/01/2023
 
 # Links
 
