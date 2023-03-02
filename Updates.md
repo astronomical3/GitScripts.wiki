@@ -1,4 +1,4 @@
-#03-01-2023
+# 03-01-2023
 
 Updated `mkgit` and `mkclone` such that the new local folder can be opened automatically in VSCode and Nova editors.
 ---
