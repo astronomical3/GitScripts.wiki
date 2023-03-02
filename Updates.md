@@ -1,3 +1,7 @@
+#03-01-2023
+
+Updated `mkgit` and `mkclone` such that the new local folder can be opened automatically in VSCode and Nova editors.
+---
 # 02-25-2023
 
 Hello, world!  Welcome to my GitScripts project, where I want to help create scripts where you can automate some of your most common, yet extremely mundane, Git workflows, such as:
