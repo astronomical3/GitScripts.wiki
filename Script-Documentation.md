@@ -2,6 +2,7 @@
 __Description__
 
 Automatically creates a `git clone` in desired directory or directory path.
+Note: must be used in a directory you want to add the clone in, and that directory cannot itself have a git repo.
 
 __Usages__
 - `~/Desktop/GitBasics/mkclone <directory> <remote_repo_url>`
