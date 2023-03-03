@@ -1,3 +1,8 @@
+# 03-03-2023
+
+I finally figured out how to get my GitScripts on $PATH so that I can call them from anywhere on my system, like any other Linux command.  After adding the directory path in the Bash Profile, I just needed to restart my computer!  I'm only starting to learn Bash scripting, but now I know how to go about this with future scripts I make.
+
+---
 # 03-01-2023
 
 Updated `mkgit` and `mkclone` such that the new local folder can be opened automatically in VSCode and Nova editors.
