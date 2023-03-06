@@ -1,6 +1,6 @@
 # 03-05-2023
 
-I added 3 more scripts today: `mkbare`, `bareclone`, and `localclone`.  Probably good for any workflows requiring a bare repository across a special network that is NOT yet published on a repo site, such as GitHub, Bitbucket, GitLab, Gerrit, and the like.
+I added 3 more scripts today: `mkbare`, `bareclone`, and `localclone`.  Probably good for any workflows requiring a bare repository across a special network that is NOT yet published on a repo site, such as GitHub, Bitbucket, GitLab, Gerrit, and the like.  Also, a couple of days before, I had created a quick rebase (`qreb`) command for rebasing a branch onto the `main` branch.
 
 ---
 # 03-03-2023
