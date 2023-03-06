@@ -56,3 +56,54 @@ __Usages__
 __Important__
 
 Must be used within a git repo.  Branch must also have been established as a remote-tracking branch.
+
+
+# qreb
+__Description__
+
+Automates rebasing of a branch of your choice onto `main` branch.
+
+__Usages__
+- `qreb`
+
+__Important__
+Must be used within a git repo.
+
+
+# mkbare
+__Description__
+
+Automates process of creating a cloned local bare repository from a local project folder.
+
+__Usages__
+- `mkbare <current_folder_name>`
+
+__Important__
+- Must be used within directory of the existing project folder you want to create your bare repo from.
+
+
+# bareclone
+__Description__
+
+Automates process of copying content from a local or system bare repo (that is not on GitHub, BitBucket, Gerrit, GitLab, etc.) into a new project folder.  Requires a command to create a daemon before using this command!
+
+__Usages__
+- In one terminal: `git daemon --verbose --export-all --base-path=.`
+- In another terminal: `bareclone <new_folder_name_or_path> <existing_bare_repo_name>`
+
+__Important__
+- Do _NOT_ include `.git` in `<existing_bare_repo_name>`
+- Must be used in the directory where the bare repo of your choice exists.
+- Both terminals must be at that directory for the entire process to work.
+
+
+# localclone
+__Description__
+
+Automates process of cloning a local project folder containing a Git repo, such that the original repo is now the `origin` remote repo for the cloned project folder.
+
+__Usages__
+- `localclone <new_folder_name> <original_folder_name`
+
+__Important__
+- Creates clone in the same directory that the original folder is in.
