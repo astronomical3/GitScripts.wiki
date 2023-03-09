@@ -1,4 +1,4 @@
-#03-08-2023
+# 03-08-2023
 
 I added a script, `openrepo`, where if a Git user configures their default editor as VSCode or Nova, the user can automatically open an existing local project folder and its Git repo at a particular branch.  If the specified branch does not yet exist, the branch is created and switched there at opening.
 
