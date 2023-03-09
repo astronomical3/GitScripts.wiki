@@ -103,7 +103,19 @@ __Description__
 Automates process of cloning a local project folder containing a Git repo, such that the original repo is now the `origin` remote repo for the cloned project folder.
 
 __Usages__
-- `localclone <new_folder_name> <original_folder_name`
+- `localclone <new_folder_name> <original_folder_name>`
 
 __Important__
 - Creates clone in the same directory that the original folder is in.
+
+
+# openrepo
+__Description__
+
+Opens up an existing repo on local machine at a particular branch.  If specified branch does not exist, the branch is created.  Right now supports automatic opening only for VSCode and Nova editors.  Otherwise just switches repo to another branch.
+
+__Usages__
+- `openrepo <existing_repo_name_or_path> <branch_name>`
+
+__Important__
+- Can use this command in current repo or anywhere else.
