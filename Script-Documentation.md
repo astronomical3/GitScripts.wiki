@@ -119,3 +119,15 @@ __Usages__
 
 __Important__
 - Can use this command in current repo or anywhere else.
+
+
+# viewbranches
+__Description__
+
+Lists all connected remote repos, local branches, and pulled remote branches for a specified local repo.  Breaks up all branches into those that are merged and unmerged.  Also allows user to see which type of branch they are viewing on the local machine when they `git checkout` or `git switch`.
+
+__Usages__
+- `viewbranches <folder_name_or_path>`
+
+__Important__
+- Can use this command in current repo or anywhere else.
