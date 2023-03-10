@@ -1,3 +1,8 @@
+# 03-10-2023
+
+Added yet another script, `viewbranches`, where a Git user can view connected remote repo and branch information, particularly about whether a branch is local or remote, and merged or unmerged, in one command.  A Git repo user or administrator can now get a quick view of some important branching and remote information (e.g. new branches made, new remote connections, merged branches that need to be deleted, etc.).  It was a very easy to code script, to be honest!
+
+---
 # 03-08-2023
 
 I added a script, `openrepo`, where if a Git user configures their default editor as VSCode or Nova, the user can automatically open an existing local project folder and its Git repo at a particular branch.  If the specified branch does not yet exist, the branch is created and switched there at opening.
