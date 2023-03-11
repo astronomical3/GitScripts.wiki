@@ -1,3 +1,12 @@
+# 03-11-2023
+
+I know I personally use `main` as the default name for my main codebase branch in Git and GitHub (that functionality came in Git version 2.28, released July 2020).  Of course, I am sure there are those who have older versions of Git that work well for them, but do not allow their global default branch name to be changed, and instead they use the old `master` branch.  
+
+As a result, since this is a public repo, and the scripts are open-source, you can either fork & clone this repo, or download the .zip folder of this repo, and change the `default_branch` variable in `qreb` to whatever default branch name you usually use in your repos.
+
+From this point on, I will try to remember to set a `default_branch` variable for any scripts where main codebase branches will be involved.
+
+---
 # 03-10-2023
 
 Added yet another script, `viewbranches`, where a Git user can view connected remote repo and branch information, particularly about whether a branch is local or remote, and merged or unmerged, in one command.  A Git repo user or administrator can now get a quick view of some important branching and remote information (e.g. new branches made, new remote connections, merged branches that need to be deleted, etc.).  It was a very easy to code script, to be honest!
