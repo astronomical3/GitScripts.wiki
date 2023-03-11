@@ -6,6 +6,8 @@ As a result, since this is a public repo, and the scripts are open-source, you c
 
 From this point on, I will try to remember to set a `default_branch` variable for any scripts where main codebase branches will be involved.
 
+Additionally, I added some functionality to the remote repo name parse (for `mkclone`) such that now one can clone via HTTPS or SSH on GitHub, GitLab, or Bitbucket.
+
 ---
 # 03-10-2023
 
