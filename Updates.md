@@ -3,6 +3,7 @@
 Added yet another script, `viewbranches`, where a Git user can view connected remote repo and branch information, particularly about whether a branch is local or remote, and merged or unmerged, in one command.  A Git repo user or administrator can now get a quick view of some important branching and remote information (e.g. new branches made, new remote connections, merged branches that need to be deleted, etc.).  It was a very easy to code script, to be honest!
 
 Also, needed to make my scripts backward compatible, e.g., use the older `git checkout` instead of `git switch` to switch branches and create new ones.
+
 ---
 # 03-08-2023
 
