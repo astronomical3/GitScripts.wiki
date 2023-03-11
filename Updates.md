@@ -2,7 +2,7 @@
 
 I know I personally use `main` as the default name for my main codebase branch in Git and GitHub (that functionality came in Git version 2.28, released July 2020).  Of course, I am sure there are those who have older versions of Git that work well for them, but do not allow their global default branch name to be changed, and instead they use the old `master` branch.  
 
-As a result, since this is a public repo, and the scripts are open-source, you can either fork & clone this repo, or download the .zip folder of this repo, and change the `default_branch` variable in `qreb` to whatever default branch name you usually use in your repos.
+As a result, since this is a public repo, and the scripts are open-source, you can either fork & clone this repo, or download the .zip folder of this repo, and change the `default_branch` variable in `qreb` to whatever default branch name you usually use in your repos (e.g. `master`, `default`, etc.).
 
 From this point on, I will try to remember to set a `default_branch` variable for any scripts where main codebase branches will be involved.
 
