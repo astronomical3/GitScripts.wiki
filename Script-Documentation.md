@@ -61,7 +61,7 @@ Must be used within a git repo.  Branch must also have been established as a rem
 # qreb
 __Description__
 
-Automates rebasing of a branch of your choice onto `main` branch.
+Automates interactive rebasing of a branch of your choice onto `main` branch.
 
 __Usages__
 - `qreb`
