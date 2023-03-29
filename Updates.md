@@ -1,3 +1,8 @@
+# 03-29-2023
+
+I just recently had some configurations done that have changed the display of the output of some commands such as `git branch`, and immediately thought of my `viewbranches` program.  I still want people who use that program to be able to have their branches listed and organized on one screen, so I started modifying that.  I may need to look into some of the other programs that use `git branch` in there, so they can modified to behave well.
+
+---
 # 03-11-2023
 
 I know I personally use `main` as the default name for my main codebase branch in Git and GitHub (that functionality came in Git version 2.28, released July 2020).  Of course, I am sure there are those who have older versions of Git that work well for them, but do not allow their global default branch name to be changed, and instead they use the old `master` branch.  
