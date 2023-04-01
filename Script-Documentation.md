@@ -80,6 +80,7 @@ __Usages__
 
 __Important__
 - Can technically use this command anywhere, but probably best practice to use the command in the project folder where you want to create the bare repository folder.  The project folder itself becomes the corktree, and is the parent directory to the bare repository.
+- You will need to take note of last instruction the command gives you before restarting the terminal or computer to finalize configuration of the bare repository.
 
 
 # bareclone
