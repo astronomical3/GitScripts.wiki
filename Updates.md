@@ -4,6 +4,8 @@ I just found some really good tutorials on how to initialize and use a bare repo
 
 Also, I quickly rewrote the new functionality for the `bareclone` script.  It now can automate the process of creating a local bare repo ANYWHERE you wish on the filesystem, and can allow for cloning either from a local repo or a remote repo.
 
+Finally, I can see the purpose now for the `localclone` script.  Originally, you would need to be in the same directory where your original repo was to clone the repo.  But now, I understand you can clone local repos anywhere in the filesystem.
+
 ---
 # 03-29-2023
 
