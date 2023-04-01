@@ -1,4 +1,4 @@
-#04-01-2023
+# 04-01-2023
 
 I just found some really good tutorials on how to initialize and use a bare repository, and have now a bit of better understanding of the concept of bare repositories.  As such, I rewrote the `mkbare` command to be about creating a totally new bare repository for a project folder, and just trying to simplify the process for all, because it does take quite a few steps, and you would need to navigate between your terminal and the .bashrc and .zshrc configuration files to get in your alias, or write out a long command line to transfer the alias command to those files.
 
