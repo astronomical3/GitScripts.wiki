@@ -1,8 +1,8 @@
 # 04-01-2023
 
-I just found some really good tutorials on how to initialize and use a bare repository, and have now a bit of better understanding of the concept of bare repositories.  As such, I rewrote the `mkbare` command to be about creating a totally new bare repository for a project folder, and just trying to simplify the process for all, because it does take quite a few steps, and you would need to navigate between your terminal and the .bashrc and .zshrc configuration files to get in your alias, or write out a long command line to transfer the alias command to those files.
+I just found some really good tutorials on how to initialize and use a bare repository, and have now a bit of better understanding of the concept of bare repositories.  As such, I rewrote the `mkbare` command to be about creating a totally new bare repository for a project folder, and just trying to simplify the process for all, because it does take quite a few steps, and you would need to navigate between your terminal and the .bashrc and .zshrc configuration files to get in your alias, or write out a long command line to transfer the alias command to those files.  The only thing that is important is that before restarting your terminal/computer to finally add in the alias, you would need to take a note about the last instruction for configuring the bare repo.
 
-The only thing that is important is that before restarting your terminal/computer to finally add in the alias, you would need to take a note about the last instruction for configuring the bare repo.
+Also, I quickly rewrote the new functionality for the `bareclone` script.  It now can automate the process of creating a local bare repo ANYWHERE you wish on the filesystem, and can allow for cloning either from a local repo or a remote repo.
 
 ---
 # 03-29-2023
