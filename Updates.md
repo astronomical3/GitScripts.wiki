@@ -4,7 +4,9 @@ I just found some really good tutorials on how to initialize and use a bare repo
 
 Also, I quickly rewrote the new functionality for the `bareclone` script.  It now can automate the process of creating a local bare repo ANYWHERE you wish on the filesystem, and can allow for cloning either from a local repo or a remote repo.
 
-Finally, I can see the purpose now for the `localclone` script.  Originally, you would need to be in the same directory where your original repo was to clone the repo.  But now, I understand you can clone local repos anywhere in the filesystem.
+Finally, I can see the new purpose now for the `localclone` script.  Originally, you would need to be in the same directory where your original repo was to clone the repo.  But now, I understand you can clone local repos anywhere in the filesystem.
+
+**Lastly, I made so many corrections to the README and some scripts all across the place, I needed to make a new `main` branch and rewrite my Git history to this `main` branch, using an orphan branch.**  That way, when more people clone and download this repo, they will have an accessible, easy-to-read history of the first files that started this project.  If you are interested in the older, somewhat jumbled original history of these first files, you are free to use `git checkout old_history` and check the `git log` there.  That branch is basically just an "archive branch" now.  I just believed that using an orphan branch and creating a smaller log would be necessary in order to ensure a clean, concise history of the project, while still not starting ENTIRELY from scratch.
 
 ---
 # 03-29-2023
