@@ -103,10 +103,10 @@ __Description__
 Automates process of cloning a local project folder containing a Git repo, such that the original repo is now the `origin` remote repo for the cloned project folder.
 
 __Usages__
-- `localclone <new_folder_name> <original_folder_name>`
+- `localclone <new_folder_name_or_path> <original_folder_name_or_path>`
 
 __Important__
-- Creates clone in the same directory that the original folder is in.
+- Can use this anywhere in the filesystem.
 
 
 # openrepo
