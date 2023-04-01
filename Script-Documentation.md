@@ -86,16 +86,15 @@ __Important__
 # bareclone
 __Description__
 
-Automates process of copying content from a local or system bare repo (that is not on GitHub, BitBucket, Gerrit, GitLab, etc.) into a new project folder.  Requires a command to create a daemon before using this command!
+Automates process of creating a local bare repository from cloning another local or remote repository.
 
 __Usages__
-- In one terminal: `git daemon --verbose --export-all --base-path=.`
-- In another terminal: `bareclone <new_folder_name_or_path> <existing_bare_repo_name>`
+- bare clone <new_folder_name_or_path> <existing_folder_name_or_path>
 
 __Important__
-- Do _NOT_ include `.git` in `<existing_bare_repo_name>`
-- Must be used in the directory where the bare repo of your choice exists.
-- Both terminals must be at that directory for the entire process to work.
+- Can be used anywhere in the filesystem that you want to create your bare repo in
+- The second argument can be the name or path of a folder with a Git repo on your local machine, or a remote Git repo on a service such as GitHub, BitBucket, GitLab, etc.
+
 
 
 # localclone
