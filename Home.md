@@ -2,7 +2,7 @@
 
 Automatic `bash` scripts to automate your common Git workflows!
 
-Last modified: 03/11/2023
+Last modified: 04/01/2023
 
 # Links
 
