@@ -73,13 +73,13 @@ Must be used within a git repo.
 # mkbare
 __Description__
 
-Automates process of creating a cloned local bare repository from a local project folder.
+Automates process of creating a new local bare repository from a local project folder.  Gives instructions for configuration where needed.
 
 __Usages__
-- `mkbare <current_folder_name>`
+- `mkbare <new_folder_name_or_path>`
 
 __Important__
-- Must be used within directory of the existing project folder you want to create your bare repo from.
+- Can technically use this command anywhere, but probably best practice to use the command in the project folder where you want to create the bare repository folder.  The project folder itself becomes the corktree, and is the parent directory to the bare repository.
 
 
 # bareclone
